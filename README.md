@@ -12,7 +12,9 @@ A desktop video editor derived from the FilmCraft project. DigiFilmCut packages 
 
 - Timeline editing
 - Color and sound workspaces inherited from FilmCraft
-- Mac app and disk image
+- Creator Studio with jump cuts, beat markers and aspect reframing
+- DigiPhotoEdit for still images and individual frames
+- Integrated editing guide and Mac disk image
 
 ## Build status
 
